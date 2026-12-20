@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Ritik Singh
 
-<!--
-**kushwaharitiksingh-max/kushwaharitiksingh-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+3rd-year BCA student at **Teerthanker Mahaveer University** (expected graduation 2027), building hands-on cybersecurity and networking tools in **Kali Linux**. Targeting a Cybersecurity / Networking internship starting **January 2027**.
 
-Here are some ideas to get you started:
+- **Focus:** Network reconnaissance, port scanning, banner grabbing, traffic analysis, and security scripting
+- **Tools & OS:** Kali Linux, Linux CLI, Nmap, Wireshark, Netcat (`nc`), Ncat, Traceroute
+- **Scripting:** Python, Bash
+- **Training:** 6-Month Cybersecurity Course (Rinex, 2024) | IIT Bombay Computer Fundamentals Test
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Highlighted Repositories
+- **[Python Port Scanner](#)** — TCP port discovery script for authorized lab reconnaissance *(replace link with your repo URL)*
+- **[Python Banner Grabber](#)** — Service and version enumeration tool for open ports *(replace link with your repo URL)*
+
+## Connect
+- LinkedIn: [linkedin.com/in/ritik-singh-6042523b8](https://www.linkedin.com/in/ritik-singh-6042523b8)
